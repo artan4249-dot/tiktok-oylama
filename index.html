@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TikTok Oylama</title>
+<style>
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 20px;
+}
+.card {
+  width: 30%;
+  background: #111;
+  border-radius: 16px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255,0,150,0.4);
+}
+img {
+  width: 100%;
+  border-radius: 12px;
+}
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  background: #ff0055;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+}
+.score {
+  font-size: 22px;
+  margin-top: 8px;
+}
+.reset {
+  margin: 20px;
+  width: calc(100% - 40px);
+  padding: 15px;
+  font-size: 18px;
+  background: #00aaff;
+  border: none;
+  border-radius: 14px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h3>Ali</h3>
+    <div class="score" id="a">0</div>
+    <button onclick="inc('a')">🌸 +10</button>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/300">
+    <h3>Veli</h3>
